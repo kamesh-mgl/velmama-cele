@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>A Royal Celebration</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="bg-canvas"></div>
+
+    <main class="container">
+        <div id="start-screen">
+            <button id="main-trigger" class="pulse-btn">Click Me</button>
+        </div>
+
+        <div id="celebration-content" class="hidden">
+            <section class="hero">
+                <h1 class="shimmer-text">Happy Birthday Mamaaa!!</h1>
+                <!-- <p class="sub-heading">To an Incredible Uncle</p> -->
+            </section>
+
+            <section class="reveal-section">
+                <div class="gold-frame">
+                    <img src="./image.jpg" alt="Uncle's Portrait" class="portrait-img">
+                </div>
+                <div class="message-text">
+                    <p>"Have a great year ahead!!"</p>
+                </div>
+                <button id="replay-btn" class="gold-btn">More Confetti!</button>
+            </section>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
